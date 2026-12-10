@@ -9,3 +9,5 @@ Project #1  Create Agents to Research and Write an Article
 
 
 Project #2  Multi-agent Customer Support Automation
+
+Project #3 Automate Event Planning
